@@ -1,0 +1,343 @@
+<!doctype html>
+<html lang="en">
+<html lang="zh-Hant">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Heng's Blog</title>
+
+
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+  
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.5/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-SgOJa3DmI69IUzQ2PVdRZhwQ+dy64/BUtbMJw1MZ8t5HZApcHrRKUc4W0kG879m7" crossorigin="anonymous">
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.5/dist/js/bootstrap.bundle.min.js"
+        integrity="sha384-k6d4wzSIapyDyv1kpU366/PK5hCdSbCRGRCMv+eplOQJWyd1fbcAu9OCUj5zNLiq"
+        crossorigin="anonymous"></script>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Quicksand:wght@300..700&display=swap" rel="stylesheet">
+
+    <style>
+        .quicksand-uniquifier-caption {
+            font-family: "Quicksand", sans-serif;
+            font-optical-sizing: auto;
+            font-weight: 900;
+            font-style: normal;
+            color: #60575B
+        }
+
+        .quicksand-uniquifier-maincontent {
+            font-family: "Quicksand", sans-serif;
+            font-optical-sizing: auto;
+            font-weight: 300;
+            font-style: normal;
+            color: black
+        }
+    </style>
+
+
+
+
+    <style>
+        /* 預設樣式 */
+        body {
+            font-family: Arial, sans-serif;
+            font-size: 20px;
+            background-color: rgb(255, 237, 240);
+            text-align: center;
+            padding: 20px;
+        }
+
+        /* 手機樣式 */
+        @media (max-width: 600px) {
+            body {
+                font-size: 16px;
+                /* 字體變小 */
+                background-color: rgb(252, 252, 215);
+                /* 背景變淡黃 */
+            }
+        }
+
+        /* 平板樣式 */
+        @media (min-width: 601px) and (max-width: 900px) {
+            body {
+                font-size: 18px;
+                /* 字體稍微縮小 */
+                background-color: rgb(253, 237, 255);
+                /* 背景變淡紫 */
+            }
+        }
+    </style>
+</head>
+
+
+<body>
+    <!--style="background-color:rgb(255, 237, 240)"-->
+    <!-- 頁頭區 -->
+<!--<body align="center">-->
+        <nav class="navbar navbar-expand-lg bg-body-tertiary">
+            <div class="container-fluid">
+                <a class="navbar-brand" href="#"><img src="assets/images/0a6b9f42b0d4a595f3bf5511ff8eb629.jpg" width="50"></a>
+                <button class="navbar-toggler" type="button" data-bs-toggle="collapse"
+                    data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent"
+                    aria-expanded="false" aria-label="Toggle navigation">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+                <div class="collapse navbar-collapse" id="navbarSupportedContent">
+                    <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+                        <li class="nav-item">
+                            <a class="nav-link active" aria-current="page" href="#">Home</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="#">Link</a>
+                        </li>
+                        <li class="nav-item dropdown">
+                            <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown"
+                                aria-expanded="false">
+                                Homeworks
+                            </a>
+                            <ul class="dropdown-menu">
+                                <li><a class="dropdown-item" href="assets/1208/index.html">JULY</a></li>
+                                <li><a class="dropdown-item" href="0311/index.html">AUGUST</a></li>
+                                <li><a class="dropdown-item" href="0318/index.html">NOVEMBER</a></li>
+                                 <li><a class="dropdown-item" href="0318/index.html">DECEMBER</a></li>
+                               
+                                <li>
+                                    <hr class="dropdown-divider">
+                                </li>
+                                <li><a class="dropdown-item" href="#">More...</a></li>
+                            </ul>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link disabled" aria-disabled="true">Disabled</a>
+                        </li>
+                    </ul>
+                    <form class="d-flex" role="search">
+                        <input class="form-control me-2" type="search" placeholder="Search" aria-label="Search">
+                        <button class="btn btn-outline-success" type="submit">Search</button>
+                    </form>
+                </div>
+            </div>
+        </nav>
+
+
+
+    <header>
+        <h1 style="color:rgb(233, 96, 119); font-family:cursive;">周姮均HeNgChUn's peRsonAl Bloggg~~~</h1>
+        <nav>
+            <a href="#section1">關於我</a>
+            <a href="#section2">工作經歷</a>
+            <a href="#section3">工作技能</a>
+            <a href="#section4">音樂作品</a>
+            <a href="#section5">視訊作品</a>
+            <a href="#section6">圖片作品</a>
+            <a href="#section7">更多資訊</a>
+        </nav>
+    </header>
+
+    <!-- 主內容區 -->
+    <main>
+
+        <div id="carouselExampleCaptions" class="carousel slide" data-bs-ride="carousel">
+            <div class="carousel-indicators">
+                <button type="button" data-bs-target="#carouselExampleCaptions" data-bs-slide-to="0" class="active"
+                    aria-current="true" aria-label="Slide 1"></button>
+                <button type="button" data-bs-target="#carouselExampleCaptions" data-bs-slide-to="1"
+                    aria-label="Slide 2"></button>
+                <button type="button" data-bs-target="#carouselExampleCaptions" data-bs-slide-to="2"
+                    aria-label="Slide 3"></button>
+            </div>
+            <div class="carousel-inner">
+                <div class="carousel-item active">
+                    <img src="assets/images/003.jpg" class="d-block w-100"alt="Le Petit Prince">
+                    <div class="carousel-caption d-none d-md-block">
+                   
+                    </div>
+                </div>
+                <div class="carousel-item">
+                    <img src="assets/images/004.jpg" class="d-block w-100"alt="Le Petit Prince">
+                    <div class="carousel-caption d-none d-md-block">
+                       
+                    </div>
+                </div>
+                <div class="carousel-item">
+                    <img src="assets/images/005.jpg" class="d-block w-100"alt="Le Petit Prince">
+                    <div class="carousel-caption d-none d-md-block">
+                       
+                    </div>
+                </div>
+            </div>
+            <button class="carousel-control-prev" type="button" data-bs-target="#carouselExampleCaptions"
+                data-bs-slide="prev">
+                <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+                <span class="visually-hidden">Previous</span>
+            </button>
+            <button class="carousel-control-next" type="button" data-bs-target="#carouselExampleCaptions"
+                data-bs-slide="next">
+                <span class="carousel-control-next-icon" aria-hidden="true"></span>
+                <span class="visually-hidden">Next</span>
+            </button>
+        </div>
+
+
+
+
+
+        <!-- 側邊欄補充資訊 -->
+        <aside style="width:30%; float:right;">
+            <blockquote>
+                <h3>❣️一直很觸動我的一句話❣️</h3>
+                <p>重點是你喜歡，「你」比較重要。</p>
+            </blockquote>
+        </aside>
+
+        <!-- 個人介紹 -->
+        <article id="section1">
+            <header>
+                <h2>🌻關於我🌻</h2>
+                <p>喜歡分享我的個人簡介以及學校生活。</p>
+            </header>
+            <section>
+                <table cellspacing="20">
+                    <tr>
+                        <td><img src="assets/images/4f45ec30da3848eac77b03761a52aa6b.jpg" alt="Heng picture"
+                                width="200"></td>
+                        <td>
+                            <h1>HengChun</h1>
+                            <p>
+                                <em><strong><a href="https://www.ntue.edu.tw/">國立台北教育大學</a></strong>資訊科學系大二學生</em>
+                            </p>
+                        </td>
+                    </tr>
+                </table>
+            </section>
+            <section style="color:rgb(172, 106, 172)">
+                <p>我是一位資科系大二學生，目前正在學習<mark>資料結構</mark> 和 <mark>Java 程式設計</mark>，並且我在課餘時間 <mark>學習電腦繪圖</mark> 與
+                    <mark>社群經營
+                    </mark>希望可以成為一個業餘插畫家，用繪畫溫暖人心。
+                </p>
+                <p>此外，我也熱愛音樂與閱讀，希望將藝術與科技結合，讓冰冷的科技可以靈活運用在藝術的世界。</p>
+            </section>
+        </article>
+
+        <!-- 工作經歷介紹 -->
+        <article id="section2">
+            <header>
+                <h2>💯學習經歷💯</h2>
+            </header>
+            <section>
+                <table>
+                    <thead>
+                        <tr>
+                            <th>Dates</th>
+                            <th>Work</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td>2024-2028</td>
+                            <td>🏫國立台北教育大學資訊科學系學生</td>
+                        </tr>
+                        <tr>
+                            <td>2028-</td>
+                            <td>🏫希望未來可以考上一所適合我的研究所</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </section>
+        </article>
+
+        <!-- 技能介紹 -->
+        <article id="section3">
+            <header>
+                <h2>💼工作技能</h2>
+            </header>
+            <section>
+                <table>
+                    <tr>
+                        <td>Java</td>
+                        <td>⭐(進步中)</td>
+                    </tr>
+                    <tr>
+                        <td>C++</td>
+                        <td>⭐(進步中)</td>
+                    </tr>
+                    <tr>
+                        <td>繪畫</td>
+                        <td>⭐⭐⭐(奠定風格與走向中)</td>
+                    </tr>
+                </table>
+            </section>
+        </article>
+
+
+
+
+
+        <!-- 音樂作品介紹 -->
+        <article id="section4">
+            <h2>🎹喜歡的電視劇OST</h2>
+            <audio controls>
+                <!-- 改為你的作品 -->
+                <h3>A Day 背著善宰跑</h3>
+                <source src="assets/audio/A Day 背著善宰跑.mp3" type="audio/mpeg">
+            </audio>
+        </article>
+
+        <!-- 視訊作品介紹 -->
+        <article id="section5">
+            <h2>📽️視訊介紹</h2>
+
+            <video width="100" controls>
+                <!-- 改為你的作品 -->
+                <source src="assets/video/2022年7月23日.mp4" type="video/mp4">
+
+        </article>
+
+        <!-- 圖片作品集介紹與描述 -->
+        <article id="section6">
+            <h2>🖍️插畫集</h2>
+            <figure style="display:inline-block;">
+                <!-- 改為你的作品 -->
+                <img src="assets/images/001.jpg" alt="可愛聖誕樹" width="450">
+                <figcaption>四個可愛的聖誕樹</figcaption>
+            </figure>
+            <figure style="display:inline-block;">
+                <!-- 改為你的作品 -->
+                <img src="assets/images/002.jpg" alt="聖誕裝飾" width="450">
+                <figcaption>聖誕裝飾插圖</figcaption>
+            </figure>
+        </article>
+
+        <!-- 嵌入PDF文件 -->
+        <article id="section7">
+            <h2>更多資訊</h2>
+            <!-- 改為你的作品 -->
+            <h3> 這學期報告的參考資料</h3>
+            <embed src="assets/pdf/【中華輔導與諮商學報】72-4_遭受歧視對男同志身心健康關係之研究：+以復原力為調節變項、內化污名與憂思反芻為中介變項.pdf" width="500"
+                height="600">
+        </article>
+
+        <!-- 互動元素 
+        <details>
+            <summary>點擊查看學習提示</summary>
+            <p>建議攜帶筆記本與筆，方便隨時記錄課堂中的關鍵知識點與靈感。</p>
+        </details>-->
+
+        <!-- 加入地圖 -->
+        <iframe
+            src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3615.2784024338266!2d121.54206247541927!3d25.02462437782254!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3442a908a8232611%3A0xeebfb2d71a5025c7!2z5ZyL56uL6Ie65YyX5pWZ6IKy5aSn5a24!5e0!3m2!1szh-TW!2stw!4v1731827435609!5m2!1szh-TW!2stw"
+            width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy"
+            referrerpolicy="no-referrer-when-downgrade"></iframe>
+    </main>
+
+    <!-- 頁尾區 -->
+    <footer>
+        <p>聯絡我們：contact@personalblog.com</p>
+        <time datetime="2025-11-17">最後更新日期：2025年11月17日</time>
+    </footer>
+</body>
+
+</html>
